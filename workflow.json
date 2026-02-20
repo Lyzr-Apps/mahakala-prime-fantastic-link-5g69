@@ -1,0 +1,46 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Prompt",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "builder_agent",
+      "type": "Agent",
+      "label": "Builder Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "life_agent",
+      "type": "Agent",
+      "label": "Life Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Response Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "builder_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "life_agent"
+    },
+    {
+      "source": "builder_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "life_agent",
+      "target": "output_node"
+    }
+  ]
+}

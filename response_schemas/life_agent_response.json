@@ -1,0 +1,50 @@
+{
+  "agent_name": "Life Agent",
+  "agent_id": "6998c198344803d1bba8942a",
+  "description": "Processes personal task commands \u2014 interprets natural-language life tasks, returns execution plans, and queues high-confidence tasks for heartbeat scheduling.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "summary": "string",
+      "tasks": [
+        {
+          "name": "string",
+          "status": "string",
+          "confidence": "number",
+          "estimated_time": "string",
+          "auto_queue": "boolean"
+        }
+      ],
+      "execution_plan": "string",
+      "next_heartbeat_tasks": [
+        "string"
+      ],
+      "platforms_involved": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "result": {
+      "summary": "Human-readable summary of the command interpretation",
+      "tasks": [
+        {
+          "name": "Task name",
+          "status": "Task status",
+          "confidence": 0,
+          "estimated_time": "Estimated execution time",
+          "auto_queue": false
+        }
+      ],
+      "execution_plan": "Step-by-step execution plan",
+      "next_heartbeat_tasks": [
+        "sample string"
+      ],
+      "platforms_involved": [
+        "sample string"
+      ]
+    }
+  }
+}

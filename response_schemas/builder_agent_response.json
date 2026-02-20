@@ -1,0 +1,30 @@
+{
+  "agent_name": "Builder Agent",
+  "agent_id": "6998c198a7b64acab9966982",
+  "description": "Processes coding and planning prompts \u2014 generates code, architecture suggestions, and explanations for the Building Sanctum. Uses ensemble logic with cloud-first and local fallback.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "overview": "string",
+      "code": "string",
+      "language": "string",
+      "explanation": "string",
+      "suggestions": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "result": {
+      "overview": "Brief summary of what was generated",
+      "code": "The generated code or plan content",
+      "language": "Programming language used",
+      "explanation": "Detailed explanation of the approach",
+      "suggestions": [
+        "sample string"
+      ]
+    }
+  }
+}

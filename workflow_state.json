@@ -1,0 +1,7 @@
+{
+  "builder_agent_id": "6998c198a7b64acab9966982",
+  "life_agent_id": "6998c198344803d1bba8942a",
+  "schedule_id": "6998c1a0399dfadeac37d4be",
+  "schedule_cron": "*/30 * * * *",
+  "schedule_timezone": "UTC"
+}

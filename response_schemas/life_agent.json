@@ -1,0 +1,74 @@
+{
+  "type": "json_schema",
+  "json_schema": {
+    "name": "AgentResponse",
+    "strict": true,
+    "schema": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "object",
+          "properties": {
+            "summary": {
+              "type": "string",
+              "description": "Human-readable summary of the command interpretation"
+            },
+            "tasks": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string",
+                    "description": "Task name"
+                  },
+                  "status": {
+                    "type": "string",
+                    "description": "Task status"
+                  },
+                  "confidence": {
+                    "type": "number",
+                    "description": "Confidence level 0-100"
+                  },
+                  "estimated_time": {
+                    "type": "string",
+                    "description": "Estimated execution time"
+                  },
+                  "auto_queue": {
+                    "type": "boolean",
+                    "description": "Whether to auto-queue for heartbeat"
+                  }
+                },
+                "required": ["name", "status", "confidence", "estimated_time", "auto_queue"],
+                "additionalProperties": false
+              },
+              "description": "List of parsed tasks"
+            },
+            "execution_plan": {
+              "type": "string",
+              "description": "Step-by-step execution plan"
+            },
+            "next_heartbeat_tasks": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Tasks queued for next heartbeat cycle"
+            },
+            "platforms_involved": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Which platforms/skills are needed"
+            }
+          },
+          "required": ["summary", "tasks", "execution_plan", "next_heartbeat_tasks", "platforms_involved"],
+          "additionalProperties": false
+        }
+      },
+      "required": ["result"],
+      "additionalProperties": false
+    }
+  }
+}

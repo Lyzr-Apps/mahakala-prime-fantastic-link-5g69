@@ -1,0 +1,44 @@
+{
+  "type": "json_schema",
+  "json_schema": {
+    "name": "AgentResponse",
+    "strict": true,
+    "schema": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "object",
+          "properties": {
+            "overview": {
+              "type": "string",
+              "description": "Brief summary of what was generated"
+            },
+            "code": {
+              "type": "string",
+              "description": "The generated code or plan content"
+            },
+            "language": {
+              "type": "string",
+              "description": "Programming language used"
+            },
+            "explanation": {
+              "type": "string",
+              "description": "Detailed explanation of the approach"
+            },
+            "suggestions": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Follow-up suggestions for improvement"
+            }
+          },
+          "required": ["overview", "code", "language", "explanation", "suggestions"],
+          "additionalProperties": false
+        }
+      },
+      "required": ["result"],
+      "additionalProperties": false
+    }
+  }
+}
